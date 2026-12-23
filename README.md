@@ -45,5 +45,35 @@ Juja measured about **324 square kilometers**, close to the official **326 to 34
 
 - QuickOSM can fail with Overpass errors. Wait and retry, or use a ready-made shapefile.
 
+<hr>
 
+<hr>
 
+# Practice 6
+
+## Section 1: Base map and print layout
+
+1. Open the Browser panel and scroll to XYZ Tiles.
+2. Double-click OpenStreetMap to add it as a base map.
+3. Move the OpenStreetMap layer below your own layers.
+4. Choose Project, then New Print Layout, and enter a title.
+5. Choose Add Item, then Add Map, and drag a rectangle on the page.
+6. Choose Add Item, then Add Legend.
+7. Choose Add Item, then Add Scale Bar.
+8. Choose Add Item, then Add North Arrow.
+
+## Section 2: Export the map
+
+1. In the layout window, choose Layout, then Export as Image.
+2. Name the PNG file and press Save.
+3. Keep the resolution at 300 DPI and press Save again.
+4. Choose Layout, then Export as PDF.
+5. Name the PDF file and press Save.
+6. Leave Create Geospatial PDF unchecked and press Save.
+
+## Project files
+
+- Practice 6 QGIS project file
+- Practice folder with the project data
+- Map layout (PNG)
+- Map layout (PDF)
