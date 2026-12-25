@@ -77,3 +77,42 @@ Juja measured about **324 square kilometers**, close to the official **326 to 34
 - Practice folder with the project data
 - Map layout (PNG)
 - Map layout (PDF)
+
+
+<hr>
+
+<hr>
+
+# Practice 7: Attribute Filtering and Raster Basics (QGIS)
+
+## Objective
+Filter vector data by its attributes and get started with raster elevation data.
+
+## Part a: Attribute filtering
+1. Copied the buildings layer from an earlier QGIS project into practice 7.
+2. Right-clicked the layer and chose **Filter** to open the Query Builder.
+3. Checked the values in the `building` field.
+4. Applied this expression:
+
+   ```sql
+   "building" = 'school'
+   ```
+
+5. Clicked **Test**, then **OK**. The map then showed only schools.
+
+## Part b: Raster elevation data (in progress)
+A raster is a grid of cells, each holding one value, such as elevation.
+
+- [x] Installed the SRTM Downloader plugin
+- [x] Got an OpenTopography API key
+- [ ] Download the SRTM elevation layer for the map area
+- [ ] Complete a raster analysis example
+
+## Tools
+- QGIS
+- OpenStreetMap data
+- SRTM Downloader plugin
+- OpenTopography
+
+## Note
+The API key is private and is not stored in this repository.
